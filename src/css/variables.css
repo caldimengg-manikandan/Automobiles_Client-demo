@@ -1,0 +1,119 @@
+/* ================================================================
+   CALDIM — Design Tokens
+   Industrial Transformation Journey
+   ================================================================ */
+
+:root {
+  /* ── Color Palette ── */
+  /* Primary: Industrial Light Mode (McKinsey-style) */
+  --color-bg-primary: #FAF9F6;     /* Bone/Warm Off-White */
+  --color-bg-secondary: #FFFFFF;   /* Pure White */
+  --color-bg-tertiary: #F0F3F6;    /* Soft Cool Grey */
+  --color-bg-elevated: #FFFFFF;    /* Pure White for Elevated Containers */
+  --color-bg-card: #E4E8ED;        /* Light Border/Card fill */
+
+  /* Accent: Transformation Amber / Dark Gold */
+  --color-accent: #9A6F1A;         /* Dark Goldenrod (highly visible on light) */
+  --color-accent-light: #B58A2B;
+  --color-accent-bright: #C2942C;
+  --color-accent-glow: rgba(154, 111, 26, 0.1);
+  --color-accent-subtle: rgba(154, 111, 26, 0.05);
+
+  /* Steel Blue — data / tech / future */
+  --color-steel: #1D4ED8;          /* Vibrant Deep Blue */
+  --color-steel-light: #2563EB;
+  --color-steel-bright: #3B82F6;
+  --color-steel-glow: rgba(37, 99, 235, 0.12);
+
+  /* Signal Red — warnings / problems */
+  --color-danger: #C0392B;         /* Crimson Red */
+  --color-danger-light: #D32F2F;
+  --color-danger-glow: rgba(211, 47, 47, 0.12);
+
+  /* Signal Green — success / future */
+  --color-success: #1B5E20;        /* Forest Green */
+  --color-success-light: #2E7D32;
+  --color-success-glow: rgba(46, 125, 50, 0.12);
+
+  /* Text */
+  --color-text-primary: #111827;   /* Dark Charcoal (slate-900) */
+  --color-text-secondary: #374151; /* Medium Slate (slate-700) */
+  --color-text-muted: #6B7280;     /* Grey (slate-500) */
+  --color-text-dim: #9CA3AF;       /* Light Grey (slate-400) */
+  --color-text-inverse: #FAF9F6;
+
+  /* Borders */
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-border-light: rgba(0, 0, 0, 0.12);
+  --color-border-accent: rgba(154, 111, 26, 0.3);
+
+  /* ── Typography ── */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Type Scale (fluid) */
+  --text-hero: clamp(3.2rem, 6vw, 5.5rem);
+  --text-display: clamp(2.4rem, 4.5vw, 4rem);
+  --text-h1: clamp(2rem, 3.5vw, 3rem);
+  --text-h2: clamp(1.6rem, 2.5vw, 2.2rem);
+  --text-h3: clamp(1.2rem, 1.8vw, 1.5rem);
+  --text-body-lg: clamp(1.1rem, 1.4vw, 1.25rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-label: 0.6875rem;
+
+  /* Line Heights */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  /* Letter Spacing */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.05em;
+  --tracking-wider: 0.1em;
+  --tracking-widest: 0.2em;
+
+  /* ── Spacing (4px grid) ── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+
+  /* ── Layout ── */
+  --max-width: 1280px;
+  --max-width-narrow: 800px;
+  --max-width-wide: 1440px;
+  --section-padding: clamp(4rem, 8vh, 8rem);
+  --gutter: clamp(1.5rem, 4vw, 4rem);
+
+  /* ── Animation ── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-cubic: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --duration-fast: 200ms;
+  --duration-normal: 400ms;
+  --duration-slow: 700ms;
+  --duration-slower: 1200ms;
+  --duration-slowest: 2000ms;
+
+  /* ── Misc ── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+}

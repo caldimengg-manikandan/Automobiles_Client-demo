@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CALDIM — The Industrial Transformation Journey</title>
+  <meta name="description" content="Experience the journey from traditional industrial operations through AI transformation. CALDIM builds the digital foundation that makes intelligent enterprises possible." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       EVOLUTION BACKGROUND (SHARED PERSISTENT GRAPHICS)
+  ═══════════════════════════════════════════════ -->
+  <div class="journey-bg" id="journey-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg" class="evolution-svg">
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="currentColor"/>
+        </marker>
+        <marker id="arrow-danger" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-danger)"/>
+        </marker>
+        <marker id="arrow-accent" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-accent)"/>
+        </marker>
+        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="6" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
+
+      <!-- Background Grid Pattern for Technical Feel -->
+      <g opacity="0.03">
+        <path d="M 0,90 L 1440,90 M 0,180 L 1440,180 M 0,270 L 1440,270 M 0,360 L 1440,360 M 0,450 L 1440,450 M 0,540 L 1440,540 M 0,630 L 1440,630 M 0,720 L 1440,720 M 0,810 L 1440,810" stroke="var(--color-text-primary)" stroke-width="1"/>
+        <path d="M 144,0 L 144,900 M 288,0 L 288,900 M 432,0 L 432,900 M 576,0 L 576,900 M 720,0 L 720,900 M 864,0 L 864,900 M 1008,0 L 1008,900 M 1152,0 L 1152,900 M 1296,0 L 1296,900" stroke="var(--color-text-primary)" stroke-width="1"/>
+      </g>
+
+      <!-- Background Layer 2: Present Day Reality (Disconnected Silo Dotted Lines) -->
+      <g class="layer-present-chaos" opacity="0.15">
+        <!-- Broken vertical connections between silos -->
+        <path d="M 1190,195 L 1190,225" stroke="var(--color-danger)" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <path d="M 1190,345 L 1190,375" stroke="var(--color-danger)" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <path d="M 1190,495 L 1190,525" stroke="var(--color-danger)" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <path d="M 1190,645 L 1190,675" stroke="var(--color-danger)" stroke-width="1.5" stroke-dasharray="4 4"/>
+        
+        <!-- Cross-department confusion links -->
+        <path d="M 980,135 C 930,135 930,285 980,285" stroke="var(--color-danger)" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#arrow-danger)"/>
+        <path d="M 980,435 C 920,435 920,585 980,585" stroke="var(--color-danger)" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#arrow-danger)"/>
+      </g>
+
+      <!-- Background Layer 3: Modern Factory (5 Labeled Department Blocks on the Right) -->
+      <g class="layer-modern-factory">
+        <!-- PROCUREMENT DEPARTMENT -->
+        <g transform="translate(1000, 80)">
+          <g id="dept-procurement" class="dept-block">
+            <rect class="dept-box" x="0" y="0" width="380" height="115" rx="8" fill="var(--color-bg-tertiary)" stroke="var(--color-border)" stroke-width="1.5"/>
+            <text class="dept-text" x="20" y="28" font-size="11" font-weight="700" letter-spacing="1.5">PROCUREMENT</text>
+            
+            <!-- Visual Workflow: PO -> Excel -> Excel -> Excel (Warning) -->
+            <g class="dept-workflow" transform="translate(20, 42)">
+              <!-- PO Document -->
+              <rect x="0" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-text-muted)" stroke-width="1.2"/>
+              <line x1="6" y1="13" x2="26" y2="13" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <line x1="6" y1="21" x2="26" y2="21" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <text x="16" y="36" fill="var(--color-text-muted)" font-size="8" font-weight="700" text-anchor="middle">PO</text>
+              
+              <path d="M42,25 L63,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Excel 1 -->
+              <rect x="73" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-danger)" stroke-width="1.2"/>
+              <line x1="79" y1="13" x2="99" y2="13" stroke="var(--color-danger-light)" stroke-width="1"/>
+              <line x1="79" y1="21" x2="99" y2="21" stroke="var(--color-danger-light)" stroke-width="1"/>
+              <text x="89" y="36" fill="var(--color-danger)" font-size="8" font-weight="700" text-anchor="middle">XLS</text>
+              
+              <path d="M115,25 L136,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Excel 2 -->
+              <rect x="146" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-danger)" stroke-width="1.2"/>
+              <line x1="152" y1="13" x2="172" y2="13" stroke="var(--color-danger-light)" stroke-width="1"/>
+              <line x1="152" y1="21" x2="172" y2="21" stroke="var(--color-danger-light)" stroke-width="1"/>
+              <text x="162" y="36" fill="var(--color-danger)" font-size="8" font-weight="700" text-anchor="middle">XLS</text>
+              
+              <path d="M188,25 L209,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Excel 3 -->
+              <rect x="219" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-danger)" stroke-width="1.2"/>
+              <line x1="225" y1="13" x2="245" y2="13" stroke="var(--color-danger-light)" stroke-width="1"/>
+              <line x1="225" y1="21" x2="245" y2="21" stroke="var(--color-danger-light)" stroke-width="1"/>
+              <text x="235" y="36" fill="var(--color-danger)" font-size="8" font-weight="700" text-anchor="middle">XLS</text>
+              
+              <!-- Red alert exclamation -->
+              <circle cx="285" cy="25" r="14" fill="var(--color-danger)"/>
+              <text x="285" y="30" fill="white" font-size="14" font-weight="900" text-anchor="middle">!</text>
+              <text x="310" y="28" fill="var(--color-danger)" font-size="9" font-weight="700">Manual</text>
+            </g>
+          </g>
+        </g>
+ 
+        <!-- ENGINEERING DEPARTMENT -->
+        <g transform="translate(1000, 230)">
+          <g id="dept-engineering" class="dept-block">
+            <rect class="dept-box" x="0" y="0" width="380" height="115" rx="8" fill="var(--color-bg-tertiary)" stroke="var(--color-border)" stroke-width="1.5"/>
+            <text class="dept-text" x="20" y="28" font-size="11" font-weight="700" letter-spacing="1.5">ENGINEERING</text>
+            
+            <!-- Visual Workflow: CAD -> Email -> Approval -> Email -> Rev Loop -->
+            <g class="dept-workflow" transform="translate(20, 42)">
+              <!-- CAD Drawing -->
+              <rect x="0" y="5" width="35" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-text-muted)" stroke-width="1.2"/>
+              <circle cx="17" cy="22" r="8" stroke="var(--color-text-dim)" stroke-width="1" fill="none"/>
+              <line x1="17" y1="14" x2="17" y2="30" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <line x1="9" y1="22" x2="25" y2="22" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <text x="17" y="37" fill="var(--color-text-muted)" font-size="6" font-weight="700" text-anchor="middle">CAD</text>
+              
+              <path d="M45,25 L63,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Email -->
+              <rect x="73" y="10" width="32" height="24" rx="2" fill="var(--color-bg-secondary)" stroke="var(--color-danger)" stroke-width="1.2"/>
+              <path d="M73,10 L89,22 L105,10" stroke="var(--color-danger)" stroke-width="1"/>
+              
+              <path d="M115,25 L136,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Stamp/Approval -->
+              <circle cx="160" cy="25" r="15" stroke="var(--color-text-muted)" stroke-width="1.2" fill="none"/>
+              <text x="160" y="29" fill="var(--color-text-muted)" font-size="8" font-weight="700" text-anchor="middle">SIGN</text>
+              
+              <path d="M185,25 L206,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Revision Email -->
+              <rect x="216" y="10" width="32" height="24" rx="2" fill="var(--color-bg-secondary)" stroke="var(--color-danger)" stroke-width="1.2"/>
+              <path d="M216,10 L232,22 L248,10" stroke="var(--color-danger)" stroke-width="1"/>
+              
+              <!-- Dashed Loop back to CAD for revision -->
+              <path d="M 232,38 C 232,54 17,54 17,49" stroke="var(--color-danger)" stroke-width="1.2" stroke-dasharray="3 3" fill="none" marker-end="url(#arrow-danger)"/>
+              <text x="125" y="52" fill="var(--color-danger)" font-size="8" font-weight="700" text-anchor="middle">REV 5 Loop</text>
+              
+              <!-- Red Warning Badge -->
+              <circle cx="285" cy="25" r="14" fill="var(--color-danger)"/>
+              <text x="285" y="29" fill="white" font-size="9" font-weight="900" text-anchor="middle">REV</text>
+              <text x="310" y="28" fill="var(--color-danger)" font-size="9" font-weight="700">Broken</text>
+            </g>
+          </g>
+        </g>
+ 
+        <!-- OPERATIONS DEPARTMENT -->
+        <g transform="translate(1000, 380)">
+          <g id="dept-operations" class="dept-block">
+            <rect class="dept-box" x="0" y="0" width="380" height="115" rx="8" fill="var(--color-bg-tertiary)" stroke="var(--color-border)" stroke-width="1.5"/>
+            <text class="dept-text" x="20" y="28" font-size="11" font-weight="700" letter-spacing="1.5">OPERATIONS</text>
+            
+            <!-- Visual Workflow: Site -> Report -> Manager -> Excel (Delay Clock) -->
+            <g class="dept-workflow" transform="translate(20, 42)">
+              <!-- Site (Factory Tower silhouette) -->
+              <path d="M 0,40 L 10,15 L 20,15 L 30,40 Z M 10,15 L 10,5 L 20,5 L 20,15 Z" fill="none" stroke="var(--color-text-muted)" stroke-width="1.5"/>
+              <text x="15" y="36" fill="var(--color-text-muted)" font-size="7" font-weight="700" text-anchor="middle">SITE</text>
+              
+              <path d="M42,25 L63,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Daily Report sheet -->
+              <rect x="73" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-text-muted)" stroke-width="1.2"/>
+              <line x1="79" y1="13" x2="99" y2="13" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <line x1="79" y1="21" x2="99" y2="21" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <text x="89" y="35" fill="var(--color-text-muted)" font-size="7" font-weight="700" text-anchor="middle">REP</text>
+              
+              <path d="M115,25 L136,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Manager Silhouette -->
+              <circle cx="162" cy="18" r="8" stroke="var(--color-text-muted)" stroke-width="1.2" fill="none"/>
+              <path d="M147,38 C147,28 177,28 177,38 Z" stroke="var(--color-text-muted)" stroke-width="1.2" fill="none"/>
+              
+              <path d="M188,25 L209,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Excel Sheet -->
+              <rect x="219" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-danger)" stroke-width="1.2"/>
+              <text x="235" y="27" fill="var(--color-danger)" font-size="8" font-weight="700" text-anchor="middle">XLS</text>
+              
+              <!-- Red delay clock -->
+              <circle cx="285" cy="25" r="14" fill="var(--color-danger)"/>
+              <path d="M 285,15 L 285,25 L 293,29" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <text x="310" y="28" fill="var(--color-danger)" font-size="9" font-weight="700">Delayed</text>
+            </g>
+          </g>
+        </g>
+ 
+        <!-- WAREHOUSE DEPARTMENT -->
+        <g transform="translate(1000, 530)">
+          <g id="dept-warehouse" class="dept-block">
+            <rect class="dept-box" x="0" y="0" width="380" height="115" rx="8" fill="var(--color-bg-tertiary)" stroke="var(--color-border)" stroke-width="1.5"/>
+            <text class="dept-text" x="20" y="28" font-size="11" font-weight="700" letter-spacing="1.5">WAREHOUSE</text>
+            
+            <!-- Visual Workflow: Pallet -> Stock count -> mismatch warning -->
+            <g class="dept-workflow" transform="translate(20, 42)">
+              <!-- Storage Box/Pallet -->
+              <rect x="0" y="10" width="35" height="30" rx="2" fill="var(--color-bg-secondary)" stroke="var(--color-text-muted)" stroke-width="1.2"/>
+              <line x1="0" y1="20" x2="35" y2="20" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <line x1="17" y1="10" x2="17" y2="40" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <text x="17" y="25" fill="var(--color-text-muted)" font-size="6" font-weight="700" text-anchor="middle">STOCK</text>
+              
+              <path d="M45,25 L66,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Stock Count sheet -->
+              <rect x="76" y="5" width="32" height="40" rx="3" fill="var(--color-bg-secondary)" stroke="var(--color-text-muted)" stroke-width="1.2"/>
+              <circle cx="84" cy="15" r="2" fill="var(--color-text-muted)"/>
+              <circle cx="84" cy="25" r="2" fill="var(--color-text-muted)"/>
+              <line x1="90" y1="15" x2="102" y2="15" stroke="var(--color-text-dim)" stroke-width="1"/>
+              <line x1="90" y1="25" x2="102" y2="25" stroke="var(--color-text-dim)" stroke-width="1"/>
+              
+              <path d="M118,25 L139,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Red Warning Triangle -->
+              <path d="M 165,38 L 180,10 L 195,38 Z" fill="var(--color-danger)"/>
+              <text x="180" y="33" fill="white" font-size="10" font-weight="900" text-anchor="middle">!</text>
+              
+              <path d="M205,25 L226,25" stroke="var(--color-text-dim)" stroke-width="1.2" marker-end="url(#arrow)"/>
+              
+              <!-- Manual Check sheet -->
+              <rect x="236" y="5" width="32" height="40" rx="3" fill="var(--color-danger)" stroke="var(--color-outline)"/>
+              <text x="252" y="27" fill="var(--color-danger)" font-size="7" font-weight="700" text-anchor="middle">CHECK</text>
+              
+              <!-- Mismatch label -->
+              <circle cx="285" cy="25" r="14" fill="var(--color-danger)"/>
+              <text x="285" y="29" fill="white" font-size="8" font-weight="900" text-anchor="middle">diff</text>
+              <text x="310" y="28" fill="var(--color-danger)" font-size="9" font-weight="700">Mismatch</text>
+            </g>
+          </g>
+        </g>
+ 
+        <!-- MANAGEMENT DEPARTMENT -->
+        <g transform="translate(1000, 680)">
+          <g id="dept-management" class="dept-block">
+            <rect class="dept-box" x="0" y="0" width="380" height="115" rx="8" fill="var(--color-bg-tertiary)" stroke="var(--color-border)" stroke-width="1.5"/>
+            <text class="dept-text" x="20" y="28" font-size="11" font-weight="700" letter-spacing="1.5">MANAGEMENT</text>
+            
+            <!-- Visual Workflow: Blindspots ? ? ? -->
+            <g class="dept-workflow" transform="translate(20, 42)">
+              <circle cx="40" cy="25" r="18" stroke="var(--color-text-muted)" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+              <text x="40" y="31" fill="var(--color-text-muted)" font-size="18" font-weight="700" text-anchor="middle">?</text>
+              
+              <circle cx="150" cy="25" r="18" stroke="var(--color-text-muted)" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+              <text x="150" y="31" fill="var(--color-text-muted)" font-size="18" font-weight="700" text-anchor="middle">?</text>
+              
+              <circle cx="260" cy="25" r="18" stroke="var(--color-text-muted)" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+              <text x="260" y="31" fill="var(--color-text-muted)" font-size="18" font-weight="700" text-anchor="middle">?</text>
+              
+              <text x="310" y="28" fill="var(--color-text-muted)" font-size="9" font-weight="700">No Visibility</text>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Background Layer 4: Emerging Future (Glow streams - Active at Stop 04) -->
+      <g class="layer-future-streams" opacity="0">
+        <!-- Connecting paths from Departments to Central AI Engine (pointing to translated x=985) -->
+        <!-- Procurement (y=137) to AI Core (x=730, y=440) -->
+        <path d="M 985,137 C 880,137 800,320 730,440" stroke="var(--color-steel)" stroke-width="3.5" class="glow-stream" fill="none"/>
+        
+        <!-- Engineering (y=287) to AI Core -->
+        <path d="M 985,287 C 880,287 810,380 730,440" stroke="var(--color-steel)" stroke-width="3.5" class="glow-stream" fill="none"/>
+        
+        <!-- Operations (y=437) to AI Core -->
+        <path d="M 985,437 C 880,437 800,437 730,440" stroke="var(--color-steel)" stroke-width="3.5" class="glow-stream" fill="none"/>
+        
+        <!-- Warehouse (y=587) to AI Core -->
+        <path d="M 985,587 C 880,587 810,500 730,440" stroke="var(--color-steel)" stroke-width="3.5" class="glow-stream" fill="none"/>
+        
+        <!-- AI Core to Management (y=737) -->
+        <path d="M 730,440 C 800,600 880,737 985,737" stroke="var(--color-steel)" stroke-width="3.5" class="glow-stream" fill="none"/>
+
+        <!-- The AI Engine Core itself -->
+        <g id="ai-engine-core" transform="translate(730, 440)">
+          <!-- Pulsing glow behind -->
+          <circle cx="0" cy="0" r="55" fill="var(--color-steel)" opacity="0.15" filter="url(#glow)"/>
+          <circle cx="0" cy="0" r="45" fill="var(--color-bg-secondary)" stroke="var(--color-steel)" stroke-width="3"/>
+          <circle cx="0" cy="0" r="35" fill="var(--color-steel)" opacity="0.08"/>
+          <!-- Inner Core -->
+          <circle cx="0" cy="0" r="12" fill="var(--color-steel)"/>
+          <!-- Orbiting rings -->
+          <circle cx="0" cy="0" r="28" stroke="var(--color-steel-light)" stroke-width="1.5" stroke-dasharray="4 6"/>
+          
+          <text x="0" y="-18" fill="var(--color-steel)" font-size="8" font-weight="900" letter-spacing="1.5" text-anchor="middle">CALDIM</text>
+          <text x="0" y="22" fill="var(--color-steel)" font-size="8" font-weight="900" letter-spacing="1.5" text-anchor="middle">CORE</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       JOURNEY PROGRESS RAIL
+  ═══════════════════════════════════════════════ -->
+  <nav id="journey-progress" aria-label="Journey progress">
+    <div class="progress-dot" data-target="stop-01" data-label="Birth of Industry"></div>
+    <div class="progress-dot" data-target="stop-02" data-label="Invisible Problem"></div>
+    <div class="progress-dot" data-target="stop-03" data-label="Cost of Manual Ops"></div>
+    <div class="progress-dot" data-target="stop-04" data-label="World Changed"></div>
+    <div class="progress-dot" data-target="stop-05" data-label="AI Reality Check"></div>
+    <div class="progress-dot" data-target="stop-06" data-label="Transformation Highway"></div>
+    <div class="progress-dot" data-target="stop-07" data-label="Meet CALDIM"></div>
+    <div class="progress-dot" data-target="stop-08" data-label="Transformation Factory"></div>
+    <div class="progress-dot" data-target="stop-09" data-label="Global Stories"></div>
+    <div class="progress-dot" data-target="stop-10" data-label="Innovation Gallery"></div>
+    <div class="progress-dot" data-target="stop-11" data-label="Command Center"></div>
+    <div class="progress-dot" data-target="stop-12" data-label="The Future"></div>
+    <div class="progress-dot" data-target="final-destination" data-label="Destination"></div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 01 — THE BIRTH OF INDUSTRY
+  ═══════════════════════════════════════════════ -->
+  <!-- ═══════════════════════════════════════════════
+       STOP 01 — THE BIRTH OF INDUSTRY
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-01" class="journey-section" data-stop="01">
+    <div class="section-inner">
+      <div class="stop-label reveal"><span>Stop 01</span></div>
+      <h1 class="hero-headline reveal delay-1">
+        Industry Built<br/><em>The Modern World</em>
+      </h1>
+
+      <div class="narration-stack" style="max-width: 600px; margin-top: var(--space-8);">
+        <!-- Group 1: The Modern World -->
+        <div class="narration-group is-visible" data-group="1">
+          <span class="narration-line">Every Vehicle.</span>
+          <span class="narration-line">Every Factory.</span>
+          <span class="narration-line">Every Warehouse.</span>
+          <span class="narration-line">Every Supply Chain.</span>
+          <span class="narration-line highlight" style="color: var(--color-accent); font-weight: 700; margin-bottom: var(--space-6);">Built The Modern World.</span>
+        </div>
+        
+        <!-- Group 2: The Evolution Gap -->
+        <div class="narration-group" data-group="2" style="margin-top: var(--space-6);">
+          <span class="narration-line">Machines evolved.</span>
+          <span class="narration-line">Factories expanded.</span>
+          <span class="narration-line">Supply chains grew.</span>
+          <span class="narration-line highlight-danger" style="color: var(--color-danger); font-weight: 700; margin-bottom: var(--space-6);">But business processes didn't.</span>
+        </div>
+
+        <!-- Group 3: The Pain -->
+        <div class="narration-group" data-group="3" style="margin-top: var(--space-6);">
+          <span class="narration-line">Spreadsheets remained.</span>
+          <span class="narration-line">Emails multiplied.</span>
+          <span class="narration-line highlight-danger" style="color: var(--color-danger); font-weight: 700; margin-bottom: var(--space-6);">Visibility disappeared.</span>
+        </div>
+
+        <!-- Group 4: The Narrator Line -->
+        <div class="narration-group" data-group="4" style="margin-top: var(--space-6);">
+          <span class="narration-line">But while machines evolved...</span>
+          <span class="narration-line highlight" style="color: var(--color-accent); font-weight: 700; margin-bottom: var(--space-3);">Business operations remained manual.</span>
+          <span class="narration-line">The problem wasn't production.</span>
+          <span class="narration-line highlight" style="color: var(--color-accent); font-weight: 700; margin-bottom: var(--space-6);">The problem was visibility.</span>
+        </div>
+
+        <!-- Group 5: Mahindra Introduction -->
+        <div class="narration-group" data-group="5" style="margin-top: var(--space-6);">
+          <span class="narration-line">Whether it's Automotive, Manufacturing, or Engineering.</span>
+          <span class="narration-line">Procurement, Warehousing, or Project Execution.</span>
+          <span class="narration-line highlight" style="color: var(--color-accent); font-weight: 700;">Every organization faces the same challenge.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 02 — THE INVISIBLE PROBLEM
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-02" class="journey-section" data-stop="02">
+    <div class="section-inner section-inner--wide">
+      <div class="stop-02-layout-grid">
+        
+        <!-- Left Column: Copy & Interactive Toggles -->
+        <div class="stop-02-content-col reveal delay-1">
+          <div class="stop-label"><span>Stop 02</span></div>
+          <h2 class="text-display">While Machines Evolved,<br/><em style="font-family:var(--font-display);color:var(--color-danger);">Processes Didn't</em></h2>
+          
+          <p class="text-body-lg" style="margin-top:var(--space-6);margin-bottom:var(--space-8);color:var(--color-text-secondary);">
+            Organizations invested millions in equipment. Yet critical workflows still depend on spreadsheets, email chains, and delayed reports.
+          </p>
+
+          <!-- Interactive Control Switch -->
+          <div class="transformation-control-panel">
+            <div class="control-panel-header">Compare Systems</div>
+            <div class="system-toggle">
+              <button class="toggle-btn active" id="toggle-legacy-btn" aria-pressed="true">
+                <span class="indicator-dot red"></span> Legacy System (Chaos)
+              </button>
+              <button class="toggle-btn" id="toggle-digital-btn" aria-pressed="false">
+                <span class="indicator-dot steel"></span> CALDIM Hub (Digital Control)
+              </button>
+            </div>
+            <p class="control-tip">Click the buttons to trigger digital transformation and watch the legacy workflows collapse into a unified portal.</p>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Showcase Stage -->
+        <div class="stop-02-visual-col reveal delay-2">
+          <div class="transformation-stage" id="transformation-stage" data-state="legacy">
+            
+            <!-- 1. The Legacy Chaos View -->
+            <div class="legacy-chaos-view">
+              <div class="chaos-title-overlay">Siloed Manual Operations</div>
+              
+              <!-- Dotted connection lines to show fragmented legacy flows -->
+              <svg class="chaos-lines-svg" viewBox="0 0 500 400" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M 80,70 L 400,90" stroke="var(--color-danger)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.3" />
+                <path d="M 400,90 L 100,200" stroke="var(--color-danger)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.3" />
+                <path d="M 100,200 L 400,220" stroke="var(--color-danger)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.3" />
+                <path d="M 400,220 L 80,310" stroke="var(--color-danger)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.3" />
+                <path d="M 80,310 L 400,330" stroke="var(--color-danger)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.3" />
+              </svg>
+
+              <!-- Outdated chaos cards -->
+              <div class="chaos-card" id="chaos-xls" style="--orig-top: 10%; --orig-left: 5%;">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+                <span>Excel Reports</span>
+              </div>
+              <div class="chaos-card" id="chaos-email" style="--orig-top: 15%; --orig-left: 62%;">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>Email Chains</span>
+              </div>
+              <div class="chaos-card" id="chaos-paper" style="--orig-top: 42%; --orig-left: 8%;">
+                <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <span>Paper Forms</span>
+              </div>
+              <div class="chaos-card" id="chaos-approvals" style="--orig-top: 48%; --orig-left: 65%;">
+                <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                <span>Manual Approvals</span>
+              </div>
+              <div class="chaos-card" id="chaos-whatsapp" style="--orig-top: 72%; --orig-left: 5%;">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>WhatsApp Updates</span>
+              </div>
+              <div class="chaos-card" id="chaos-delayed" style="--orig-top: 75%; --orig-left: 62%;">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span>Delayed Reports</span>
+              </div>
+            </div>
+
+            <!-- 2. The Digital Web Application Hub View -->
+            <div class="digital-hub-view" aria-hidden="true">
+              <div class="digital-browser-frame">
+                <!-- Browser Header -->
+                <div class="browser-header">
+                  <div class="browser-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-yellow"></span>
+                    <span class="dot-green"></span>
+                  </div>
+                  <div class="browser-title-bar">
+                    <svg viewBox="0 0 24 24" class="lock-icon" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <span>portal.caldim.ai/dashboard</span>
+                  </div>
+                  <div class="browser-status">
+                    <span class="pulse-green"></span>
+                    <span class="status-lbl">System Active</span>
+                  </div>
+                </div>
+
+                <!-- Browser Main Body -->
+                <div class="browser-body">
+                  <!-- Sidebar Navigation -->
+                  <div class="browser-sidebar">
+                    <div class="sidebar-logo">
+                      <span class="logo-dot"></span> CALDIM
+                    </div>
+                    <div class="sidebar-menu">
+                      <div class="menu-item active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                        <span>Dashboard</span>
+                      </div>
+                      <div class="menu-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        <span>Workflows</span>
+                      </div>
+                      <div class="menu-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <span>Rules Engine</span>
+                      </div>
+                      <div class="menu-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                        <span>Audit Trails</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Browser Content Panel -->
+                  <div class="browser-content">
+                    <!-- Metrics Cards -->
+                    <div class="content-metrics">
+                      <div class="metric-card">
+                        <div class="metric-val text-steel">99.8%</div>
+                        <div class="metric-lbl">Process Automation</div>
+                      </div>
+                      <div class="metric-card">
+                        <div class="metric-val text-success">&lt; 2m</div>
+                        <div class="metric-lbl">Decision Latency</div>
+                      </div>
+                    </div>
+
+                    <!-- Workflow Actions Log -->
+                    <div class="control-workflow-panel">
+                      <div class="panel-title">Unified Control Stream</div>
+                      <div class="workflow-logs">
+                        <div class="log-line">
+                          <span class="status-badge success">AUTO-APPROVED</span>
+                          <span class="log-text">Procurement PO-2026-09 approved by protocol</span>
+                        </div>
+                        <div class="log-line">
+                          <span class="status-badge success">SYNCED</span>
+                          <span class="log-text">Engineering CAD Rev-5 synchronized with Production</span>
+                        </div>
+                        <div class="log-line">
+                          <span class="status-badge success">ACTIVE</span>
+                          <span class="log-text">Operations real-time data active; 0 manual delays</span>
+                        </div>
+                        <div class="log-line">
+                          <span class="status-badge success">RESOLVED</span>
+                          <span class="log-text">Warehouse inventory mismatch corrected automatically</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 03 — THE COST OF MANUAL OPERATIONS
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-03" class="journey-section" data-stop="03">
+    <div class="section-inner">
+      <div class="stop-label reveal"><span>Stop 03</span></div>
+      <h2 class="text-display reveal delay-1">The Biggest Problem Is Not Technology<br/><em style="font-family:var(--font-display);color:var(--color-danger-light);">It's Visibility</em></h2>
+
+      <div class="cost-grid">
+        <div class="cost-item reveal delay-1">
+          <div class="cost-item__indicator"></div>
+          <p class="cost-item__text">Delayed decisions due to missing real-time data</p>
+        </div>
+        <div class="cost-item reveal delay-2">
+          <div class="cost-item__indicator"></div>
+          <p class="cost-item__text">Missing information scattered across departments</p>
+        </div>
+        <div class="cost-item reveal delay-3">
+          <div class="cost-item__indicator"></div>
+          <p class="cost-item__text">Lack of accountability without audit trails</p>
+        </div>
+        <div class="cost-item reveal delay-4">
+          <div class="cost-item__indicator"></div>
+          <p class="cost-item__text">Human errors in data entry and reporting</p>
+        </div>
+        <div class="cost-item reveal delay-5">
+          <div class="cost-item__indicator"></div>
+          <p class="cost-item__text">Lost productivity from redundant manual work</p>
+        </div>
+        <div class="cost-item reveal delay-6">
+          <div class="cost-item__indicator"></div>
+          <p class="cost-item__text">Missed approvals creating operational bottlenecks</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 04 — THEN THE WORLD CHANGED
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-04" class="journey-section" data-stop="04">
+    <div class="transition-overlay" aria-hidden="true"></div>
+
+    <!-- Animated data streams -->
+    <div class="data-streams" aria-hidden="true" id="data-streams-container"></div>
+
+    <div class="section-inner text-center">
+      <div class="stop-label reveal" style="justify-content:center;"><span>Stop 04</span></div>
+      <h2 class="text-hero reveal delay-1" style="margin:0 auto;">The AI Revolution<br/><em style="font-family:var(--font-display);color:var(--color-steel-bright);">Has Arrived</em></h2>
+
+      <div class="section-separator section-separator--center reveal delay-2"></div>
+
+      <p class="narration reveal delay-3" style="margin:0 auto;text-align:center;">
+        Every boardroom started asking the same question.<br/>
+        <strong style="color:var(--color-text-primary);font-style:normal;">"How do we use AI?"</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 05 — THE AI REALITY CHECK
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-05" class="journey-section" data-stop="05">
+    <div class="section-inner">
+      <div class="stop-label reveal"><span>Stop 05</span></div>
+      <h2 class="text-display reveal delay-1">AI Cannot Learn<br/><em style="font-family:var(--font-display);color:var(--color-steel-bright);">From Chaos</em></h2>
+
+      <!-- Puzzle Animation -->
+      <!-- Puzzle Animation -->
+      <div class="puzzle-container is-scattered reveal-scale delay-2" id="puzzle-container">
+        <div class="puzzle-piece">
+          <svg viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="8" fill="none" stroke="var(--color-steel)" stroke-width="2.5"/><text x="40" y="46" text-anchor="middle" fill="var(--color-steel)" font-size="12" font-weight="700" font-family="var(--font-body)">Excel</text></svg>
+        </div>
+        <div class="puzzle-piece">
+          <svg viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="8" fill="none" stroke="var(--color-danger)" stroke-width="2.5"/><text x="40" y="46" text-anchor="middle" fill="var(--color-danger)" font-size="12" font-weight="700" font-family="var(--font-body)">Email</text></svg>
+        </div>
+        <div class="puzzle-piece">
+          <svg viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="8" fill="none" stroke="var(--color-accent)" stroke-width="2.5"/><text x="40" y="46" text-anchor="middle" fill="var(--color-accent)" font-size="12" font-weight="700" font-family="var(--font-body)">Paper</text></svg>
+        </div>
+        <div class="puzzle-piece">
+          <svg viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="8" fill="none" stroke="var(--color-text-muted)" stroke-width="2.5"/><text x="40" y="46" text-anchor="middle" fill="var(--color-text-muted)" font-size="12" font-weight="700" font-family="var(--font-body)">Silos</text></svg>
+        </div>
+      </div>
+ 
+      <!-- Architecture Diagram -->
+      <div class="reveal delay-3 stop-05-architecture" style="max-width:900px;margin:var(--space-10) auto 0;text-align:center;">
+        <svg viewBox="0 0 600 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;">
+          <!-- Step 1: Disconnected Systems -->
+          <g class="flow-step" data-step="1">
+            <rect x="15" y="15" width="130" height="50" rx="8" stroke="var(--color-danger)" stroke-width="2" stroke-dasharray="4 4" fill="var(--color-bg-secondary)"/>
+            <text x="80" y="45" text-anchor="middle" fill="var(--color-danger)" font-size="10" font-weight="700" font-family="var(--font-body)">Disconnected Systems</text>
+          </g>
+          
+          <!-- Arrow 1 -->
+          <g class="flow-arrow" data-arrow="1">
+            <line x1="155" y1="40" x2="185" y2="40" stroke="var(--color-text-dim)" stroke-width="2"/>
+            <polygon points="185,36 193,40 185,44" fill="var(--color-text-dim)"/>
+          </g>
+          
+          <!-- Step 2: Connected Platform -->
+          <g class="flow-step" data-step="2">
+            <rect x="200" y="15" width="130" height="50" rx="8" stroke="var(--color-accent)" stroke-width="2" fill="var(--color-bg-secondary)"/>
+            <text x="265" y="45" text-anchor="middle" fill="var(--color-accent)" font-size="10" font-weight="700" font-family="var(--font-body)">Connected Platform</text>
+          </g>
+          
+          <!-- Arrow 2 -->
+          <g class="flow-arrow" data-arrow="2">
+            <line x1="340" y1="40" x2="370" y2="40" stroke="var(--color-text-dim)" stroke-width="2"/>
+            <polygon points="370,36 378,40 370,44" fill="var(--color-text-dim)"/>
+          </g>
+          
+          <!-- Step 3: AI Engine -->
+          <g class="flow-step" data-step="3">
+            <rect x="385" y="15" width="100" height="50" rx="8" stroke="var(--color-steel)" stroke-width="2" fill="var(--color-bg-secondary)"/>
+            <text x="435" y="45" text-anchor="middle" fill="var(--color-steel)" font-size="10" font-weight="700" font-family="var(--font-body)">AI Engine</text>
+          </g>
+          
+          <!-- Arrow 3 -->
+          <g class="flow-arrow" data-arrow="3">
+            <line x1="495" y1="40" x2="515" y2="40" stroke="var(--color-text-dim)" stroke-width="2"/>
+            <polygon points="515,36 523,40 515,44" fill="var(--color-text-dim)"/>
+          </g>
+          
+          <!-- Step 4: Insights -->
+          <g class="flow-step" data-step="4">
+            <rect x="525" y="15" width="60" height="50" rx="8" stroke="var(--color-success)" stroke-width="2" fill="var(--color-bg-secondary)"/>
+            <text x="555" y="45" text-anchor="middle" fill="var(--color-success)" font-size="10" font-weight="700" font-family="var(--font-body)">Insights</text>
+          </g>
+          
+          <!-- Caption -->
+          <g class="flow-caption">
+            <text x="300" y="115" text-anchor="middle" fill="var(--color-text-muted)" font-size="12" font-weight="600" font-family="var(--font-body)" font-style="italic">Before AI can transform an organization,</text>
+            <text x="300" y="138" text-anchor="middle" fill="var(--color-text-primary)" font-size="12" font-weight="700" font-family="var(--font-body)" font-style="italic">the organization must transform its data.</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 06 — THE TRANSFORMATION HIGHWAY
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-06" class="journey-section" data-stop="06">
+    <div class="section-inner" style="max-width:800px;">
+      <div class="stop-label reveal" style="justify-content:center;"><span>Stop 06</span></div>
+      <h2 class="text-display text-center reveal delay-1">The Transformation<br/><em style="font-family:var(--font-display);color:var(--color-accent);">Highway</em></h2>
+
+      <div class="roadmap-container" id="roadmap">
+        <div class="roadmap-path" aria-hidden="true"></div>
+        <div class="roadmap-path__fill" id="roadmap-fill" aria-hidden="true"></div>
+ 
+        <div class="roadmap-checkpoint reveal" data-checkpoint="1">
+          <div class="roadmap-connector-line"></div>
+          <div class="roadmap-checkpoint__dot"></div>
+          <div class="roadmap-checkpoint__label">Manual Operations</div>
+        </div>
+        <div class="roadmap-checkpoint reveal" data-checkpoint="2">
+          <div class="roadmap-connector-line"></div>
+          <div class="roadmap-checkpoint__dot"></div>
+          <div class="roadmap-checkpoint__label">Digital Operations</div>
+        </div>
+        <div class="roadmap-checkpoint reveal" data-checkpoint="3">
+          <div class="roadmap-connector-line"></div>
+          <div class="roadmap-checkpoint__dot"></div>
+          <div class="roadmap-checkpoint__label">Connected Operations</div>
+        </div>
+        <div class="roadmap-checkpoint reveal" data-checkpoint="4">
+          <div class="roadmap-connector-line"></div>
+          <div class="roadmap-checkpoint__dot"></div>
+          <div class="roadmap-checkpoint__label">Automated Operations</div>
+        </div>
+        <div class="roadmap-checkpoint reveal" data-checkpoint="5">
+          <div class="roadmap-connector-line"></div>
+          <div class="roadmap-checkpoint__dot"></div>
+          <div class="roadmap-checkpoint__label">Intelligent Operations</div>
+        </div>
+        <div class="roadmap-checkpoint reveal" data-checkpoint="6">
+          <div class="roadmap-connector-line"></div>
+          <div class="roadmap-checkpoint__dot"></div>
+          <div class="roadmap-checkpoint__label">AI Powered Enterprise</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 07 — MEET CALDIM
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-07" class="journey-section" data-stop="07">
+    <div class="section-inner section-inner--narrow text-center">
+      <div class="stop-label reveal" style="justify-content:center;"><span>Stop 07</span></div>
+
+      <div class="caldim-logo-section reveal delay-1">
+        <img src="/caldim-logo.png" alt="CALDIM" id="caldim-logo" />
+      </div>
+
+      <h2 class="text-display reveal delay-2">We Build The Road<br/><em style="font-family:var(--font-display);color:var(--color-accent);">To AI</em></h2>
+
+      <div class="section-separator section-separator--center reveal delay-3"></div>
+
+      <div class="caldim-positioning reveal delay-4">
+        <p>Most organizations try to jump directly to AI.</p>
+        <p>We build the <strong style="color:var(--color-accent);">digital foundation</strong> that makes AI possible.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 08 — THE TRANSFORMATION FACTORY
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-08" class="journey-section" data-stop="08">
+    <div class="section-inner section-inner--wide">
+      <div class="stop-label reveal"><span>Stop 08</span></div>
+      <h2 class="text-display reveal delay-1">The Transformation<br/><em style="font-family:var(--font-display);color:var(--color-accent);">Factory</em></h2>
+
+      <div class="machine-container reveal delay-2">
+        <div class="machine-pipeline" id="machine-pipeline">
+          <!-- Input -->
+          <div class="machine-input">
+            <div class="machine-input__label">Input</div>
+            <div class="machine-input__text">Manual Processes</div>
+          </div>
+
+          <div class="machine-arrow" data-stage="0"></div>
+
+          <!-- Stages -->
+          <div class="machine-stages">
+            <div class="machine-stage" data-stage="1">
+              <div class="machine-stage__title">Digitize</div>
+              <div class="machine-stage__from">Excel</div>
+              <span class="machine-stage__arrow-down">↓</span>
+              <div class="machine-stage__to">Applications</div>
+            </div>
+            <div class="machine-arrow" data-stage="1"></div>
+            <div class="machine-stage" data-stage="2">
+              <div class="machine-stage__title">Connect</div>
+              <div class="machine-stage__from">Departments</div>
+              <span class="machine-stage__arrow-down">↓</span>
+              <div class="machine-stage__to">One Platform</div>
+            </div>
+            <div class="machine-arrow" data-stage="2"></div>
+            <div class="machine-stage" data-stage="3">
+              <div class="machine-stage__title">Automate</div>
+              <div class="machine-stage__from">Tasks</div>
+              <span class="machine-stage__arrow-down">↓</span>
+              <div class="machine-stage__to">Workflows</div>
+            </div>
+            <div class="machine-arrow" data-stage="3"></div>
+            <div class="machine-stage" data-stage="4">
+              <div class="machine-stage__title">Enable Intelligence</div>
+              <div class="machine-stage__from">Data</div>
+              <span class="machine-stage__arrow-down">↓</span>
+              <div class="machine-stage__to">Insights</div>
+            </div>
+          </div>
+
+          <div class="machine-arrow" data-stage="4"></div>
+
+          <!-- Output -->
+          <div class="machine-output">
+            <div class="machine-output__label">Output</div>
+            <div class="machine-output__text">Digital Enterprise</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 09 — STORIES FROM AROUND THE WORLD
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-09" class="journey-section" data-stop="09">
+    <div class="section-inner">
+      <div class="stop-label reveal"><span>Stop 09</span></div>
+      <h2 class="text-display reveal delay-1">Stories From<br/><em style="font-family:var(--font-display);color:var(--color-accent);">Around The World</em></h2>
+
+      <!-- World Map SVG -->
+      <div class="world-map-container reveal delay-2">
+        <svg class="world-map-svg" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg" id="world-map">
+          <!-- Simplified world map outlines -->
+          <!-- North America -->
+          <path d="M150,120 L200,80 L260,90 L280,120 L270,160 L250,200 L230,240 L200,260 L180,240 L160,200 L140,160 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- South America -->
+          <path d="M230,280 L260,270 L280,300 L290,350 L280,400 L260,430 L240,420 L220,380 L210,340 L220,300 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- Europe -->
+          <path d="M440,80 L480,70 L520,80 L530,110 L510,140 L480,150 L450,140 L430,110 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- Africa -->
+          <path d="M460,180 L500,170 L530,200 L540,260 L530,320 L510,360 L480,370 L460,340 L450,280 L440,220 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- Middle East -->
+          <path d="M540,140 L580,130 L600,160 L590,190 L560,200 L540,180 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- India -->
+          <path d="M620,160 L660,150 L680,180 L690,220 L680,260 L660,280 L640,260 L620,230 L610,200 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.4"/>
+          <!-- Southeast Asia / China -->
+          <path d="M700,120 L760,100 L800,120 L810,160 L790,190 L750,200 L720,180 L700,150 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- Japan -->
+          <path d="M830,140 L840,115 L845,117 L833,142 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+          <!-- Australia -->
+          <path d="M770,330 L830,320 L860,340 L870,380 L850,400 L810,410 L780,390 L760,360 Z" stroke="var(--color-text-dim)" stroke-width="0.8" fill="var(--color-bg-elevated)" opacity="0.3"/>
+
+          <!-- Connection lines -->
+          <line x1="260" y1="180" x2="570" y2="175" stroke="var(--color-accent)" stroke-width="0.5" stroke-dasharray="4 4" opacity="0.3" class="map-connection"/>
+          <line x1="570" y1="175" x2="650" y2="220" stroke="var(--color-accent)" stroke-width="0.5" stroke-dasharray="4 4" opacity="0.3" class="map-connection"/>
+          <line x1="650" y1="220" x2="835" y2="128" stroke="var(--color-accent)" stroke-width="0.5" stroke-dasharray="4 4" opacity="0.3" class="map-connection"/>
+
+          <!-- USA Marker -->
+          <g class="map-marker" data-story="sfe" transform="translate(220, 160)">
+            <circle class="marker-pulse" cx="0" cy="0" r="5"/>
+            <circle class="marker-dot" cx="0" cy="0" r="5" />
+          </g>
+
+          <!-- Bahrain Marker -->
+          <g class="map-marker" data-story="acg" transform="translate(570, 175)">
+            <circle class="marker-pulse" cx="0" cy="0" r="5"/>
+            <circle class="marker-dot" cx="0" cy="0" r="5"/>
+          </g>
+
+          <!-- India Markers (3 companies) -->
+          <g class="map-marker" data-story="tvs" transform="translate(650, 220)">
+            <circle class="marker-pulse" cx="0" cy="0" r="5"/>
+            <circle class="marker-dot" cx="0" cy="0" r="5"/>
+          </g>
+          <g class="map-marker" data-story="yanmar" transform="translate(835, 128)">
+            <circle class="marker-pulse" cx="0" cy="0" r="5"/>
+            <circle class="marker-dot" cx="0" cy="0" r="5"/>
+          </g>
+          <g class="map-marker" data-story="shangrila" transform="translate(640, 240)">
+            <circle class="marker-pulse" cx="0" cy="0" r="5"/>
+            <circle class="marker-dot" cx="0" cy="0" r="5"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Story Cards -->
+      <div class="story-cards">
+        <div class="story-card reveal delay-1" data-story="tvs">
+          <div class="story-card__flag">🇮🇳</div>
+          <div class="story-card__company">TVS</div>
+          <div class="story-card__type">Manufacturing Transformation</div>
+          <p class="story-card__detail">End-to-end manufacturing process digitization driving operational excellence.</p>
+        </div>
+        <div class="story-card reveal delay-2" data-story="yanmar">
+          <div class="story-card__flag">🇯🇵</div>
+          <div class="story-card__company">YANMAR</div>
+          <div class="story-card__type">Warehouse Management &amp; Operational Automation</div>
+          <p class="story-card__detail">Complete warehouse visibility and automated operational workflows.</p>
+        </div>
+        <div class="story-card reveal delay-3" data-story="shangrila">
+          <div class="story-card__flag">🇮🇳</div>
+          <div class="story-card__company">Shangrila</div>
+          <div class="story-card__type">Process Digitization</div>
+          <p class="story-card__detail">Transforming manual processes into streamlined digital workflows.</p>
+        </div>
+        <div class="story-card reveal delay-4" data-story="sfe">
+          <div class="story-card__flag">🇺🇸</div>
+          <div class="story-card__company">SFE</div>
+          <div class="story-card__type">Steel Estimation Automation</div>
+          <p class="story-card__detail">Excel → Enterprise Platform. Automating complex steel estimation workflows.</p>
+        </div>
+        <div class="story-card reveal delay-5" data-story="acg">
+          <div class="story-card__flag">🇧🇭</div>
+          <div class="story-card__company">ACG</div>
+          <div class="story-card__type">CRM &amp; Enquiry Management</div>
+          <p class="story-card__detail">Centralized customer relationship and enquiry management platform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 10 — THE INNOVATION GALLERY
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-10" class="journey-section" data-stop="10">
+    <div class="section-inner">
+      <div class="stop-label reveal"><span>Stop 10</span></div>
+      <h2 class="text-display reveal delay-1">The Innovation<br/><em style="font-family:var(--font-display);color:var(--color-accent);">Gallery</em></h2>
+      <p class="text-body-lg reveal delay-2" style="max-width:640px;margin-top:var(--space-4);">Every product exists because a real challenge demanded a solution.</p>
+
+      <!-- Product Ecosystem SVG -->
+      <div class="ecosystem-container reveal-scale delay-3" id="product-ecosystem">
+        <svg class="ecosystem-lines" viewBox="0 0 900 500" preserveAspectRatio="xMidYMid meet">
+          <!-- Connection lines from center (450,250) to each node -->
+          <line x1="450" y1="250" x2="450" y2="60" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="450" y1="250" x2="170" y2="140" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="450" y1="250" x2="730" y2="140" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="450" y1="250" x2="130" y2="320" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="450" y1="250" x2="770" y2="320" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="450" y1="250" x2="280" y2="440" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="450" y1="250" x2="620" y2="440" stroke="var(--color-border-light)" stroke-width="1" stroke-dasharray="4 4"/>
+        </svg>
+
+        <!-- Center Hub -->
+        <div class="ecosystem-center">
+          <span class="ecosystem-center__text">Project<br/>Dashboard</span>
+        </div>
+
+        <!-- Product Nodes -->
+        <div class="ecosystem-node" style="top:20px;left:50%;transform:translateX(-50%);">
+          <div class="ecosystem-node__title">CAL MISC</div>
+          <div class="ecosystem-node__desc">When estimation became a bottleneck</div>
+        </div>
+        <div class="ecosystem-node" style="top:100px;left:10%;">
+          <div class="ecosystem-node__title">CAL BUY</div>
+          <div class="ecosystem-node__desc">When procurement became slow</div>
+        </div>
+        <div class="ecosystem-node" style="top:100px;right:10%;">
+          <div class="ecosystem-node__title">CAL TRACK</div>
+          <div class="ecosystem-node__desc">When workforce visibility was missing</div>
+        </div>
+        <div class="ecosystem-node" style="top:280px;left:5%;">
+          <div class="ecosystem-node__title">Asset Management</div>
+          <div class="ecosystem-node__desc">When assets became invisible</div>
+        </div>
+        <div class="ecosystem-node" style="top:280px;right:5%;">
+          <div class="ecosystem-node__title">CAL RIMS</div>
+          <div class="ecosystem-node__desc">When recruitment became difficult</div>
+        </div>
+        <div class="ecosystem-node" style="bottom:20px;left:22%;">
+          <div class="ecosystem-node__title">Steel Transmittal</div>
+          <div class="ecosystem-node__desc">When document control became critical</div>
+        </div>
+        <div class="ecosystem-node" style="bottom:20px;right:22%;">
+          <div class="ecosystem-node__title">Warehouse Mgmt</div>
+          <div class="ecosystem-node__desc">When inventory visibility became essential</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 11 — THE EXECUTIVE COMMAND CENTER
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-11" class="journey-section" data-stop="11">
+    <div class="section-inner">
+      <div class="stop-label reveal"><span>Stop 11</span></div>
+      <h2 class="text-display reveal delay-1">One View.<br/><em style="font-family:var(--font-display);color:var(--color-steel-bright);">Complete Visibility.</em></h2>
+
+      <p class="text-body-lg reveal delay-2" style="max-width:640px;margin-top:var(--space-4);">
+        Leaders should not wait for reports. Leaders should see reality in real time.
+      </p>
+
+      <!-- Live Data Sheet View -->
+      <div class="dashboard-sheet-view" id="dashboard-sheet-view">
+        <div class="sheet-actions">
+          <div class="sheet-search">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input type="text" id="sheet-search-input" placeholder="Search reports..." aria-label="Search reports" />
+          </div>
+          <div class="sheet-meta">
+            <span class="sheet-pulse"></span>
+            <span class="sheet-meta-text">All Systems Synchronized</span>
+          </div>
+        </div>
+
+        <div class="report-table-wrapper">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th>Department / Report</th>
+                <th>Score</th>
+                <th>Status</th>
+                <th>Target</th>
+                <th>Last Update</th>
+                <th>Lead Owner</th>
+              </tr>
+            </thead>
+            <tbody id="report-table-body">
+              <tr data-category="Project Portfolio">
+                <td class="td-name">
+                  <span class="dept-badge badge-blue"></span>
+                  <strong>Project Portfolio</strong>
+                </td>
+                <td class="td-score">
+                  <div class="score-container">
+                    <span class="score-num">75%</span>
+                    <div class="score-progress"><div class="score-progress-bar" style="width: 0%; background: var(--color-steel);" data-target="75%"></div></div>
+                  </div>
+                </td>
+                <td><span class="status-pill status-track">On Track</span></td>
+                <td>85% Target</td>
+                <td class="td-time">10m ago</td>
+                <td>PMO Lead</td>
+              </tr>
+              <tr data-category="Resource Utilization">
+                <td class="td-name">
+                  <span class="dept-badge badge-accent"></span>
+                  <strong>Resource Utilization</strong>
+                </td>
+                <td class="td-score">
+                  <div class="score-container">
+                    <span class="score-num">65%</span>
+                    <div class="score-progress"><div class="score-progress-bar" style="width: 0%; background: var(--color-accent);" data-target="65%"></div></div>
+                  </div>
+                </td>
+                <td><span class="status-pill status-risk">Attention</span></td>
+                <td>80% Target</td>
+                <td class="td-time">Real-time</td>
+                <td>HR Operations</td>
+              </tr>
+              <tr data-category="MOM Tracking">
+                <td class="td-name">
+                  <span class="dept-badge badge-green"></span>
+                  <strong>MOM Tracking</strong>
+                </td>
+                <td class="td-score">
+                  <div class="score-container">
+                    <span class="score-num">80%</span>
+                    <div class="score-progress"><div class="score-progress-bar" style="width: 0%; background: var(--color-success);" data-target="80%"></div></div>
+                  </div>
+                </td>
+                <td><span class="status-pill status-track">On Track</span></td>
+                <td>75% Target</td>
+                <td class="td-time">5m ago</td>
+                <td>Exec Secretary</td>
+              </tr>
+              <tr data-category="Delivery Health">
+                <td class="td-name">
+                  <span class="dept-badge badge-steel-bright"></span>
+                  <strong>Delivery Health</strong>
+                </td>
+                <td class="td-score">
+                  <div class="score-container">
+                    <span class="score-num">85%</span>
+                    <div class="score-progress"><div class="score-progress-bar" style="width: 0%; background: var(--color-steel-bright);" data-target="85%"></div></div>
+                  </div>
+                </td>
+                <td><span class="status-pill status-track">Optimal</span></td>
+                <td>90% Target</td>
+                <td class="td-time">2m ago</td>
+                <td>QA Lead</td>
+              </tr>
+              <tr data-category="Financial Status">
+                <td class="td-name">
+                  <span class="dept-badge badge-accent-bright"></span>
+                  <strong>Financial Status</strong>
+                </td>
+                <td class="td-score">
+                  <div class="score-container">
+                    <span class="score-num">70%</span>
+                    <div class="score-progress"><div class="score-progress-bar" style="width: 0%; background: var(--color-accent-bright);" data-target="70%"></div></div>
+                  </div>
+                </td>
+                <td><span class="status-pill status-risk">Attention</span></td>
+                <td>85% Target</td>
+                <td class="td-time">1h ago</td>
+                <td>Finance Director</td>
+              </tr>
+              <tr data-category="Risk Management">
+                <td class="td-name">
+                  <span class="dept-badge badge-danger"></span>
+                  <strong>Risk Management</strong>
+                </td>
+                <td class="td-score">
+                  <div class="score-container">
+                    <span class="score-num">60%</span>
+                    <div class="score-progress"><div class="score-progress-bar" style="width: 0%; background: var(--color-danger-light);" data-target="60%"></div></div>
+                  </div>
+                </td>
+                <td><span class="status-pill status-danger">Action Required</span></td>
+                <td>50% Target</td>
+                <td class="td-time">1m ago</td>
+                <td>Risk Committee</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       STOP 12 — THE FUTURE
+  ═══════════════════════════════════════════════ -->
+  <section id="stop-12" class="journey-section" data-stop="12">
+    <div class="section-inner section-inner--wide">
+      <div class="stop-label reveal"><span>Stop 12</span></div>
+      
+      <h2 class="text-display reveal delay-1" style="margin-bottom: var(--space-4);">Imagine Mahindra<br/><em style="font-family:var(--font-display);color:var(--color-steel-bright);">Two Years From Now</em></h2>
+      
+      <!-- ═══════════════════════════════════════════════
+           THE PERFECT FIT (PROJECT ANALYTICS DASHBOARD)
+      ═══════════════════════════════════════════════ -->
+      <div class="dashboard-overview reveal delay-2" style="margin-top: var(--space-8);">
+        <p class="text-body-lg" style="margin-top: var(--space-4); margin-bottom: var(--space-8); max-width: 600px;">
+          An industrial-grade platform engineered to unify Mahindra's complex vehicle programs, plant operations, and cross-functional engineering teams.
+        </p>
+
+        <div class="dashboard-hub-layout">
+          <!-- Left Side: Hub Core -->
+          <div class="hub-core-col reveal delay-2">
+            <div class="hub-core">
+              <div class="hub-core-pulse"></div>
+              <div class="hub-core-pulse delay"></div>
+              <div class="hub-core-inner">
+                <span>CALDIM<br/>CORE</span>
+              </div>
+            </div>
+          </div>
+        
+          <!-- Center: SVG Connecting Lines -->
+          <div class="hub-lines-col reveal delay-3">
+            <svg class="hub-svg" viewBox="0 0 100 600" preserveAspectRatio="none">
+              <path d="M 0 300 C 50 300, 50 50, 100 50" class="hub-line" />
+              <path d="M 0 300 C 50 300, 50 150, 100 150" class="hub-line" />
+              <path d="M 0 300 C 50 300, 50 250, 100 250" class="hub-line" />
+              <path d="M 0 300 C 50 300, 50 350, 100 350" class="hub-line" />
+              <path d="M 0 300 C 50 300, 50 450, 100 450" class="hub-line" />
+              <path d="M 0 300 C 50 300, 50 550, 100 550" class="hub-line" />
+            </svg>
+          </div>
+        
+          <!-- Right Side: The Spokes (Cards) -->
+          <div class="hub-spokes-col">
+          <!-- Card 1 -->
+          <div class="feature-card reveal-scale delay-2">
+            <div class="feature-card__header">
+              <span class="feature-icon">🗂️</span>
+              <span class="feature-badge badge-blue">Project Master</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-title">Vehicle Program Management</h3>
+              <p class="feature-desc">Unifies SUV/EV launches and plant capacity upgrades. Eliminates siloed Excel trackers for a single governed repository.</p>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="feature-card reveal-scale delay-2">
+            <div class="feature-card__header">
+              <span class="feature-icon">📅</span>
+              <span class="feature-badge badge-steel-bright">Milestone Tracking</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-title">Design Gate Compliance</h3>
+              <p class="feature-desc">Live tracker for PDP Gate Reviews (G0–G6) and DVP status. Instantly highlights schedule slippage against baselines.</p>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="feature-card reveal-scale delay-3">
+            <div class="feature-card__header">
+              <span class="feature-icon">💰</span>
+              <span class="feature-badge badge-success">Budget Intelligence</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-title">Program Cost Governance</h3>
+              <p class="feature-desc">Tracks engineering spend and Capex with AI procurement intelligence to surface vendor delays and overrun risks early.</p>
+            </div>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="feature-card reveal-scale delay-3">
+            <div class="feature-card__header">
+              <span class="feature-icon">🤝</span>
+              <span class="feature-badge badge-accent">AI Meetings & MOM</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-title">Decision Traceability</h3>
+              <p class="feature-desc">Live speech-to-text capture for MRM/PRM meetings. AI summarizes outcomes and tracks action items to closure.</p>
+            </div>
+          </div>
+          
+          <!-- Card 5 -->
+          <div class="feature-card reveal-scale delay-4">
+            <div class="feature-card__header">
+              <span class="feature-icon">🤖</span>
+              <span class="feature-badge badge-warning">AI Agent View</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-title">Intelligent Program Insights</h3>
+              <p class="feature-desc">Conversational interface for VPs: "What programs are at risk this quarter?" No SQL required—just answers.</p>
+            </div>
+          </div>
+          
+          <!-- Card 6 -->
+          <div class="feature-card reveal-scale delay-4">
+            <div class="feature-card__header">
+              <span class="feature-icon">⚠️</span>
+              <span class="feature-badge badge-danger">Escalation Management</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-title">Problem Resolution Governance</h3>
+              <p class="feature-desc">Replaces WhatsApp with structured 8D/CAPA workflows for plant stoppages and supplier non-conformances.</p>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="dashboard-footer reveal delay-5">
+          <div class="footer-stat">
+            <strong class="text-accent">40–60%</strong>
+            <span>Reduction in Reporting Effort</span>
+          </div>
+          <div class="footer-stat">
+            <strong class="text-success">Zero</strong>
+            <span>MOM Action Item Leakage</span>
+          </div>
+          <div class="footer-stat">
+            <strong class="text-steel-bright">Real-time</strong>
+            <span>Leadership Visibility</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FINAL DESTINATION
+  ═══════════════════════════════════════════════ -->
+  <section id="final-destination" class="journey-section" data-stop="final">
+    <div class="final-line" id="final-line-1">
+      The Future Doesn't Belong To Organizations With More Software.
+    </div>
+
+    <div class="final-line final-line--secondary" id="final-line-2">
+      It Belongs To Organizations With Better Decisions.
+    </div>
+
+    <div class="final-branding" id="final-branding">
+      <img src="/caldim-logo.png" alt="CALDIM" />
+      <p class="final-tagline">Transforming Ideas Into Intelligent Enterprises</p>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
